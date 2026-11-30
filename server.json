@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.islamify/mcp",
+  "title": "Islamify.ai",
+  "description": "Verified Qur'an, Mushaf, Hifz, classical Hadith & 4,900+ scholarly sources with quote checks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://platform.islamify.ai",
+  "icons": [
+    {
+      "src": "https://platform.islamify.ai/static/img/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"],
+      "theme": "light"
+    },
+    {
+      "src": "https://platform.islamify.ai/static/img/icon-512-dark.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"],
+      "theme": "dark"
+    },
+    {
+      "src": "https://platform.islamify.ai/static/img/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.islamify.ai/mcp"
+    }
+  ]
+}

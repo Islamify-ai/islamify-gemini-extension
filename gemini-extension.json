@@ -1,0 +1,19 @@
+{
+  "name": "islamify",
+  "version": "1.0.0",
+  "description": "Official Islamify.ai MCP extension for verified Qur'an, Medina Mushaf, Hifz, Hadith, and 4,900+ scholarly sources.",
+  "contextFileName": "GEMINI.md",
+  "settings": [
+    {
+      "name": "Islamify.ai API Key (optional)",
+      "description": "Optional API key if connecting without interactive OAuth login (create at https://platform.islamify.ai/dashboard).",
+      "envVar": "ISLAMIFY_API_KEY",
+      "sensitive": true
+    }
+  ],
+  "mcpServers": {
+    "islamify": {
+      "httpUrl": "https://mcp.islamify.ai/mcp"
+    }
+  }
+}
