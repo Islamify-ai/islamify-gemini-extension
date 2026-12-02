@@ -7,11 +7,11 @@ You have access to the official **Islamify.ai** remote MCP server (`https://mcp.
 - **Medina Mushaf pages & splits:** `islamify_quran_mushaf` retrieves exact 604-page Medina Mushaf pages (1–604) with optional `divide_into` (2–8) sections for daily reading or study plans.
 - **Hifz / Mutashabihat:** `islamify_hifz_helper` deterministically finds similar or twin verses (such as Surah 7:51 and 6:70) and returns structured recall notes.
 - **Classical Hadith:** `islamify_hadith_search` searches 10 classical Hadith collections by collection/number or keyword with Arabic text and translations.
-- **Scholarly library & verification:** `islamify_scholarly_sources` (classical public-domain and written-licensed works with title, author, volume, and page citations), `islamify_translate_source` (working translations alongside the Arabic excerpt), `islamify_verify_quotes` (canonical Qur'an and Hadith quote verification), `islamify_ask_verified` (source-grounded educational overview across the four Sunni schools of law), plus read-only `search` and `fetch`.
-- **Account & API key management:** `islamify_account_status`, `islamify_manage_api_key`, and `islamify_revoke_api_key` (only when requested by the user).
+- **Scholarly library & verification:** `islamify_scholarly_sources` (over 5,100 classical public-domain and written-licensed works with title, author, volume, and page citations), `islamify_translate_source` (working translations alongside the Arabic excerpt), `islamify_verify_quotes` (canonical Qur'an and Hadith quote verification), `islamify_ask_verified` (source-grounded educational overview across the four Sunni schools of law), plus read-only `search` and `fetch`.
+- **Account & API key management:** `islamify_account_status`, `islamify_manage_api_key`, and `islamify_revoke_api_key` (with `keys:manage` scope; key revocation uses a two-step confirmation flow requiring `confirm=true` after explicit user confirmation).
 
-## Output & Citation Rules
-- Preserve Arabic script returned by the tools verbatim without altering diacritics or words.
-- Place every Arabic Qur'an verse, Hadith passage, or scholarly quote alone in its own right-to-left paragraph starting with `U+200F` (no Latin prefixes or bullet markers on the Arabic line), and place translations in a separate left-to-right paragraph underneath.
-- Cite Qur'an verses cleanly by Surah, verse, and Medina Mushaf page (never append "(Uthmani)" or internal database names), Hadiths by collection and number, and classical books by title, author, volume, and page. Preserve partner foundation or publisher attributions whenever returned for written-licensed works.
+## Output Format & Attribution
+- Tool responses include unaltered Arabic script in standalone paragraphs marked with `U+200F` for right-to-left display, followed by translations in separate left-to-right paragraphs.
+- Structured citations provide Surah, verse, and Medina Mushaf page numbers for Qur'an verses, collection and number for Hadiths, and book title, author, volume, and page for classical works, alongside partner foundation or publisher attributions whenever returned for written-licensed works.
+- Full corpus, translation, and font licence attributions are published at https://platform.islamify.ai/sources?lang=en.
 - All outputs are strictly for education and primary-source research and do not constitute a religious legal ruling (fatwa).

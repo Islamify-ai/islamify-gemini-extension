@@ -1,6 +1,6 @@
 # Islamify.ai — Official Gemini CLI Extension
 
-Connect **Google Gemini CLI** directly to **Islamify.ai** (`https://mcp.islamify.ai/mcp`), operated by non-profit **EMAD gUG (haftungsbeschränkt)** in Munich, Germany, for original Arabic Qur'an verses, exact 604-page Medina Mushaf page splits, Hifz (Mutashabihat) twin-verse comparisons, 10 classical Hadith collections, quote verification, and over 4,700 classical and written-licensed Islamic scholarly works.
+Connect **Google Gemini CLI** directly to **Islamify.ai** (`https://mcp.islamify.ai/mcp`), operated by non-profit **EMAD gUG (haftungsbeschränkt)** in Munich, Germany, for original Arabic Qur'an verses, exact 604-page Medina Mushaf page splits, Hifz (Mutashabihat) twin-verse comparisons, 10 classical Hadith collections, quote verification, and over 5,100 classical and written-licensed Islamic scholarly works. With the optional `keys:manage` scope, it can also manage and revoke your Islamify.ai REST API keys (with two-step confirmation) and set spending caps.
 
 ## Install
 
