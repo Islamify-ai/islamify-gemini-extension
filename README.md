@@ -22,7 +22,7 @@ gemini mcp add --transport http islamify https://mcp.islamify.ai/mcp
 - **Account & Key Management:** `islamify_account_status`, `islamify_manage_api_key`, and `islamify_revoke_api_key`.
 
 ## Privacy & Data Handling
-Operated on servers in **Germany** by EMAD gUG. Prompt texts and generated answers are **not** stored in usage telemetry logs, and AI-assisted inference runs strictly with **zero model training**. Retention periods: OAuth access tokens (`1 hour`), refresh tokens (`30 days` or immediately revoked in Dashboard), technical call counts (`90 days`), and statutory billing records (`8 years`).
+Operated on servers in **Germany** by EMAD gUG. Prompt texts and generated answers are **not** stored in usage telemetry logs, and AI-assisted inference runs strictly with **zero model training**. Retention periods: OAuth access tokens (`30 days`), refresh tokens (`up to 365 days of inactivity` or immediately revoked in Dashboard), technical call counts (`90 days`), and statutory billing records (`8 years`).
 
 ## Links & Contact
 - Setup & Documentation: https://platform.islamify.ai/mcp-setup?lang=en
